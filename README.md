@@ -1,8 +1,12 @@
+
+
 # Android实现的美食分享平台APP
 
 ## 一、简介
 
 个人独立开发的美食分享平台APP
+
+本地数据库使用LitePal（food_db）
 
 [Github：https://github.com/chenchenxh/FoodShareTest](https://github.com/chenchenxh/FoodShareTest)
 
